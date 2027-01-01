@@ -833,6 +833,14 @@ if page == "Executive overview":
     st.subheader("Sri Lanka Distribution Map")
     metric = st.selectbox("Map metric", ["Net sales (LKR)", "Invoiced quantity", "Number of dealers", "Materials distributed", "Tax amount (LKR)"], key="overview_metric")
     district_map(filtered, metric)
+    st.subheader("Stockist List")
+    stockist_rows = filtered[
+        filtered["Sold_to_Party_Type"].fillna("").astype(str).str.contains("stockist", case=False, na=False)
+    ]
+    if stockist_rows.empty:
+        st.info("No stockists match the selected filters.")
+    else:
+        top_table(stockist_rows, "Sold_to_Party", limit=max(1, stockist_rows["Sold_to_Party"].nunique()))
     st.subheader("Top 10 Sold-to-Parties")
     party_types = sorted(filtered["Sold_to_Party_Type"].dropna().astype(str).unique())
     if party_types:
