@@ -1,0 +1,16 @@
+{
+  "A0501": {"product_name": "Flipper 479.8 g/l EW", "category": "Biopesticide"},
+  "A0515": {"product_name": "Profenophos 50% EC", "category": "Insecticide"},
+  "A0518": {"product_name": "Fipronil 0.3% GR", "category": "Insecticide"},
+  "A0519": {"product_name": "Fipronil 5% S.C.", "category": "Insecticide"},
+  "A0520": {"product_name": "Imidacloprid 20% S.C.", "category": "Insecticide"},
+  "A0521": {"product_name": "B.P.M.C. 50% E.C.", "category": "Insecticide"},
+  "A0530": {"product_name": "Abamectin 1.8% E.C.", "category": "Insecticide"},
+  "A0543": {"product_name": "M.C.P.A. 60% S.L.", "category": "Weedicide"},
+  "A0545": {"product_name": "Diuron 80% W.P.", "category": "Weedicide"},
+  "A0550": {"product_name": "Pretilachlor 30% E.C.", "category": "Weedicide"},
+  "A0558": {"product_name": "Glyphosate 36% SL", "category": "Weedicide"},
+  "A0570": {"product_name": "Tebuconazole 25% E.W.", "category": "Fungicide"},
+  "A0572": {"product_name": "Mancozeb 80% W.P.", "category": "Fungicide"},
+  "A0574": {"product_name": "Captan 50% W.P.", "category": "Fungicide"}
+}
